@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import { PIT, UNIT_BOX, std, glow, box, sign, group, instances, canvasTexture, textTexture } from './stadium.js';
 
-export const TRACK_WIDTH = 11; // room for three or four cars side by side
+export const TRACK_WIDTH = 14; // room for three or four cars side by side
 export const HALF = TRACK_WIDTH / 2;
 export const CURB = 1.3;
 export const BARRIER = HALF + 4;
